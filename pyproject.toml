@@ -7,7 +7,9 @@ authors = [
     { name = "bdonka", email = "dbrodzinska@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "markitdown[pdf]>=0.1.10",
+]
 
 [project.scripts]
 rag-and-langchain = "rag_and_langchain:main"
